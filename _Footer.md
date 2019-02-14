@@ -4,4 +4,4 @@
 
 [_Blacklist_](./Blacklist)
 
-[Remise à zéro](./Remis-%C3%A0-z%C3%A9ro)
+[Remise à zéro](./Remise-%C3%A0-z%C3%A9ro)
