@@ -9,6 +9,6 @@ Le but est de poster un message le plus tard possible :
 * **entre 02:00 et 02:59 → 6 points** ;
 * **entre 03:00 et 04:59 → 10 points**.
 
-Avant 21h et après 4h59 → pas de point!
+Avant 21:00 et après 04:59 → pas de point !
 
 Note: il n’y a pas d’accumulation si on poste chaque heure.
