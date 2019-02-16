@@ -11,4 +11,4 @@ Le but est de poster un message le plus tard possible :
 
 Avant 21:00 et après 04:59 → pas de point !
 
-Note: il n’y a pas d’accumulation si on poste chaque heure.
+Note : il n’y a pas d’accumulation si on poste chaque heure.
