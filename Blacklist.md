@@ -1,5 +1,5 @@
 ## La _blacklist_
-Elle a pour but de ne pas compter les points de ceux qui s’y trouvent.
+Ceux qui s'y inscrivent sont ignorés par le compteur.
 
 
 ### Pour y entrer
