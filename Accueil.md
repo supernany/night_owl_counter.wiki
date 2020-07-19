@@ -8,4 +8,4 @@ Il se repère sur l’heure UTC à laquelle les messages sont postés puis fait 
 
 Il se base sur l’identifiant des membres du forum. Un identifiant égale un compte ; il n’y a pas de cumul de points pour ceux qui ont plusieurs comptes. En revanche, le changement de pseudonyme ne pose pas de problème.
 
-Si on veut juste discuter sur le _topic_ mais ne pas marquer de points, on peut demander à être inscrit dans la _blacklist_. On peut aussi à tout moment demander à sortir de la _blacklist_. On peut également demander à ce que ses points soient remis à zéro et ainsi sortir de la liste des points.
+Si on veut juste discuter sur le _topic_ mais ne pas marquer de points, on peut demander à être inscrit dans la _blocklist_. On peut aussi à tout moment demander à sortir de la _blocklist_. On peut également demander à ce que ses points soient remis à zéro et ainsi sortir de la liste des points.
