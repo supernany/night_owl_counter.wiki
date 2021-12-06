@@ -12,3 +12,16 @@ Le but est de poster un message le plus tard possible :
 Avant 21:00 et après 04:59 → pas de point !
 
 Note : il n’y a pas d’accumulation si on poste chaque heure.
+       Si vous éditez un message, l’heure de modification sera prise en compte.
+
+
+
+Points bonus :
+* crime parfait ; message posté à minuit pile (00:00:00) → + la moitié des points du créneau horaire soit 2 points supplémentaires ;
+* tout pile ; message  à l’heure pile (xx:00:00) → + 1 point pour deux tout pile, le crime parfait comptant pour un tout pile,
+                                    soit 4 points supplémentaires possibles par nuit ;
+* moins une ; message posté à cinq heures moins une seconde (04:59:59) → + la moitié des points du créneau horaire soit 5 points supplémentaires.
+
+Pas de bonus entre 5h et 20h59.
+
+Note : seule l’heure de l’envoi du message compte, pas l’heure de modification.
